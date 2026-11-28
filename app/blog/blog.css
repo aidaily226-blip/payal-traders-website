@@ -35,3 +35,15 @@
 .back{display:inline-block;margin-bottom:16px;font-weight:600;color:var(--denim)}
 @media(max-width:900px){.layout{grid-template-columns:1fr}.side{position:static}}
 @media(max-width:600px){.card{grid-template-columns:1fr}.card-body{padding:0 20px 22px}.card-img img{min-height:180px;height:200px}}
+/* MDX article content */
+.post h3{font-size:1.4rem;margin:26px 0 6px}
+.post ul,.post ol{margin:0 0 16px 1.3em}
+.post li{margin-bottom:6px}
+.post a{color:var(--denim);text-decoration:underline}
+.post strong{font-weight:700}
+.post blockquote{margin:0 0 16px;padding:8px 16px;border-left:4px solid var(--leather);background:var(--bg);color:var(--text)}
+.post img{max-width:100%;height:auto;border-radius:4px;margin:8px 0 16px}
+.post hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+.post table{display:block;overflow-x:auto;border-collapse:collapse;margin:0 0 16px;width:100%}
+.post th,.post td{border:1px solid var(--line);padding:8px 12px;text-align:left}
+.post th{background:var(--bg)}

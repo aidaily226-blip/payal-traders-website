@@ -1,1 +1,1 @@
-{"name":"payal-traders","version":"1.0.0","private":true,"scripts":{"dev":"next dev","build":"next build","start":"npx serve out"},"dependencies":{"next":"^14.2.35","react":"18.3.1","react-dom":"18.3.1"}}
+{"name":"payal-traders","version":"1.0.0","private":true,"scripts":{"dev":"next dev","build":"next build","start":"npx serve out"},"dependencies":{"gray-matter":"^4.0.3","next":"^14.2.35","next-mdx-remote":"^5.0.0","react":"18.3.1","react-dom":"18.3.1","remark-gfm":"^4.0.1"}}

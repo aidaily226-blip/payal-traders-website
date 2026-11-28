@@ -1,3 +1,5 @@
+import { MDXRemote } from "next-mdx-remote/rsc";
+import remarkGfm from "remark-gfm";
 import Shell from "../Shell";
 import Sidebar from "../Sidebar";
 import { POSTS } from "../../../lib/posts";
@@ -22,7 +24,7 @@ export default function Post({ params }) {
           <p className="meta">{fmt(p.date)} · {readTime(p)} min read</p>
           <img className="hero-img" src={p.image} alt={p.title} />
           {p.credit && <p className="credit">{p.credit}</p>}
-          {p.body.map((b, i) => typeof b === "string" ? <p key={i}>{b}</p> : <h2 key={i}>{b.h}</h2>)}
+          <MDXRemote source={p.content} options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }} />
         </article>
         <Sidebar currentSlug={p.slug} />
       </div>
